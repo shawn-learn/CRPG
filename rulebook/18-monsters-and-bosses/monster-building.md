@@ -1,0 +1,35 @@
+---
+id: 18.monster-building
+title: Building monsters
+status: empty
+version: 0
+depends_on: []
+used_by: []
+tags: []
+---
+
+# Building monsters
+
+> Status: empty. Fill in. See [rule format](../00-overview/rule-format.md) for what each section means.
+
+## Summary
+
+## Stat table
+
+## Role adjustments
+
+## Inputs
+
+## Procedure
+
+## Outputs and effects
+
+## Interactions and stacking
+
+## Edge cases
+
+## Worked examples
+
+## Software notes
+
+## Open questions

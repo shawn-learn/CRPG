@@ -1,0 +1,37 @@
+---
+id: 14.mounts-and-vehicles
+title: Mounts and vehicles
+status: empty
+version: 0
+depends_on: []
+used_by: []
+tags: []
+---
+
+# Mounts and vehicles
+
+> Status: empty. Fill in. See [rule format](../00-overview/rule-format.md) for what each section means.
+
+## Summary
+
+## Mounts
+
+## Vehicles
+
+## Ships
+
+## Inputs
+
+## Procedure
+
+## Outputs and effects
+
+## Interactions and stacking
+
+## Edge cases
+
+## Worked examples
+
+## Software notes
+
+## Open questions
